@@ -1,9 +1,11 @@
 In this first sprint the primary goal is to create the initial generator and spawn two rooms that connect via a hallway or door at runtime. 
 I think that is the most basic functionality to expect from the project and hopefully I can push it further this sprint.
-If possible, the stretch goal will be ...
 
-The INFO
 
-The BEGINNING
+So what we need to a heive this is a room. We start with a square room with 4 walls and doors in the orthogonal directions. This is our template room that the others are based on. The first thing was to get the room to spawn, so on begin play we spawn the room actor. It was successfully spawned and our pawn(default 3rd person UE template character) can walk on it. Spawning a second room was achieved using a new variable to set the limit for the number of rooms we are spawning. Problem. The rooms were spawned on top of each other. So I set a random position on the X plane for the second room to spawn, which it did. Rooms nowhere near each other.
 
-The TRIAL
+I spent some time looking for a solution and creating exit point components for a world transform seemed the best idea. The room template was updated with an exit point and the new room set to spawn at that point. Two rooms spawned next to each other, the pawn can move from one room to the other. It was much simpler than anticipated and I had kind of completed my first goal for the sprint. 
+
+Next we created a list for the exit points so one can be chosen at random to spawn a new room. Upped the room count so more rooms would be spawned in and the beginning of a dungeon was forming. Sometimes the room count was off, but looking at the actors list they were there. I had revisited my first problem, overlapping. To check for overlap I added a box collider to the room, and then created an event to check for any collisions and remove the last room placed if a collision was detected. This caused problems with overlapping the level geometry and such so a made custom collision channel to isolate the room collider. This worked well and no more overlapping issues for now.
+
+At this stage we have our code running at startup and generating X amount of rooms connected at their exits, our pawn can move through them. The layout of the dungeon is very stale so I created several variations of the room with different exits to create some randomness.
