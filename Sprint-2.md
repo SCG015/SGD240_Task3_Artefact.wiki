@@ -1,5 +1,8 @@
 The goal by the end of sprint 2 is to have a dungeon with a starting room, a solvable generated path, an exit room, and auxiliary rooms spawned in. I 
 
 We can start with building an exit room. This room has no exits and a collision object that will end the game. With the exit built we can start by having it spawn after 1 room. (Now is a good time to test what happens when the room spawn limit is 0). Then we can have it spawn after 5, then 10, then 15 and then that should be enough, but we will go until say 50 or 100 why not. See if the infinite loop still happens.
-
+(Results go here)
 After that we spawn aux rooms. Making rooms spawn after the exit means running code adapted from the original generator after the initial room spawn limit is reached, which we will need to change to something like primary path limit for the first generator.
+(Results go here)
+Now we need to find a way to make sure the dungeon exit is always reachable. The easy way I will try first will be a random walk, and then if I have time I want to experiment with wave function collapse.
+(Results go here)
