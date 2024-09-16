@@ -1,0 +1,1 @@
+Created a second branch to begin the wave function collapse generator, the current generator is just about complete and I don't want to risk breaking anything, at least not before the demonstration.
