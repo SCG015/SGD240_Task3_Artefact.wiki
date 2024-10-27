@@ -1,21 +1,21 @@
 There are two methods, one complete one incomplete.
 
-Random Walk Generator
+# Random Walk Generator
 
-Map-RandomWalk
+## Map-RandomWalk
 
-Blueprint- PrimaryPathGenerator
+## Blueprint- PrimaryPathGenerator
 
 
 Select the PrimaryPathGenerator Actor in the level to view the exposed settings. Here we can change the number and type of rooms we are spawning. There can be issues with spawning some room types 7 and 8 at higher room counts.
 Run in viewport will spawn a pawn and allow you to explore the dungeon. Run as simulation will allow you to watch the dungeon generate room by room.
 
 
-Wave Function Collapse Generator
+# Wave Function Collapse Generator
 
-Map- WaveFunctionCollapse
+## Map- WaveFunctionCollapse
 
-Blueprint-BP_MapGenerator
+## Blueprint-BP_MapGenerator
 
 
 
